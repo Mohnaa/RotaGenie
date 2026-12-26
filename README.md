@@ -65,7 +65,7 @@ Streamlit prints a local URL (normally http://localhost:8501).
 
 One employee per line:
 
-    Arya 12-21-2004:28-11-2025
+    Arya 21-12-2004:28-11-2025
     Mohnaa 08-02-2002
 
 Date ranges are inclusive. Employee names may contain spaces. Invalid entries are reported in the application.
