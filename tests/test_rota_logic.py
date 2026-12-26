@@ -29,8 +29,8 @@ def test_partial_leave_makes_employee_ineligible_for_weekly_shift():
 
 
 def test_month_boundary_only_counts_in_month_working_dates():
-    leave_map = {"usha": {date(2026, 2, 1)}}
-    assert availability_for_week("Usha", date(2026, 1, 26), 2026, 2, False, leave_map) == "ok"
+    leave_map = {"usha": {date(2026, 1, 31)}}
+    assert availability_for_week("Usha", date(2026, 1, 26), 2026, 2, True, leave_map) == "ok"
 
 
 def test_weekly_roles_are_unique_and_respect_leave():
