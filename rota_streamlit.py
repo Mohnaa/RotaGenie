@@ -26,7 +26,7 @@ with st.sidebar:
     st.header("Employee leave")
     st.caption("One entry per line: Employee dd-mm-yyyy:dd-mm-yyyy. Single-day leave: use one date.")
     leave_text = st.text_area("Leave entries",
-        value="Usha 24-11-2025:28-11-2025\nMohnaa 28-11-2025", height=120)
+        value="", height=120)
     st.divider()
     st.header("Weekly rotation sequences")
     morning_text = st.text_input("Morning", "Usha,Simran,Sanskar,Mohnaa,Vamsi")
